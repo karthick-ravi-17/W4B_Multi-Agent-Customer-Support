@@ -1,0 +1,15 @@
+======================================================================
+TIMESTAMP: 2026-11-30 20:34:41
+QUERY: Is there any show rack available
+----------------------------------------------------------------------
+[1. ASSISTANT ANSWER (FAISS RAG + Knowledge)]
+The catalog lists a **Wardrobe Clothes Rack (SKU FN-215)**: a freestanding garment rail with a bottom shoe shelf and side hooks for coats. **Source:** *Product Catalog (100 Items).pdf*, page 2.
+
+If by “show rack” you meant a different kind of rack, tell me what you’d like to display. The catalog excerpt confirms the product is listed, but doesn’t provide current stock or availability.
+----------------------------------------------------------------------
+[2. WEB SEARCH ASSISTANT ANSWER (Live Web)]
+Yes—there’s a **Wardrobe Clothes Rack (SKU FN-215)** listed in the catalog. It’s a freestanding garment rail with a bottom shelf for shoes and side hooks for coats.
+
+The catalog confirms the item is listed, but it doesn’t show current stock or availability. If you meant a different kind of rack for displaying something, let me know what you’d like to display.
+======================================================================
+
